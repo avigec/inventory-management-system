@@ -7,7 +7,9 @@ Choose SQLite by setting `backend = "sqlite"` in Streamlit secrets
 (or the environment variable DB_BACKEND=sqlite).
 """
 import os
+import shutil
 import sqlite3
+import tempfile
 from datetime import date
 
 import mysql.connector
@@ -95,6 +97,14 @@ class _SQLiteConnection:
         return True
 
 
+def _writable_sqlite_path():
+    """Copy the demo DB to a writable temp folder (the app folder is read-only on Streamlit Cloud)."""
+    target = os.path.join(tempfile.gettempdir(), "inventory_demo.db")
+    if not os.path.exists(target):
+        shutil.copyfile(DEFAULT_SQLITE_PATH, target)
+    return target
+
+
 def connect_to_db():
     if _is_sqlite():
         path = None
@@ -102,7 +112,8 @@ def connect_to_db():
             path = _secrets().get("sqlite_path")
         except Exception:
             pass
-        return _SQLiteConnection(path or os.getenv("SQLITE_PATH", DEFAULT_SQLITE_PATH))
+        path = path or os.getenv("SQLITE_PATH") or _writable_sqlite_path()
+        return _SQLiteConnection(path)
     return mysql.connector.connect(**_config())
 
 
