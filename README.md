@@ -3,7 +3,7 @@
 A full-stack inventory management system built with **MySQL**, **Python** and **Streamlit**. It tracks products, suppliers, stock movements and purchase reorders, with business logic handled by MySQL stored procedures and views.
 
 **🔗 Live demo:** https://vigec-inventory.streamlit.app/  
-**🎥 Demo video / GIF:** _add here_
+**🎥 Demo video / GIF:https://youtu.be/akxIUdB4Wqc 
 
 ![Dashboard screenshot](docs/dashboard.png)
 ![Operational tasks screenshot](docs/dashboard2.png)
