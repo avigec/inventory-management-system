@@ -39,7 +39,7 @@ Stored procedures: `AddNewProductManualID`, `MarkReorderAsReceived` · View: `pr
 
 ## 🚀 Run locally
 ```bash
-git clone https://github.com/<your-username>/inventory-management-system.git
+git clone https://github.com/avigec/inventory-management-system.git
 cd inventory-management-system
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -58,6 +58,6 @@ Hosted on Streamlit Community Cloud with a managed MySQL database (credentials s
 - Low-stock email alerts
 
 ## 👤 Author
-**Avinash Kumar** — [LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+**Avinash Kumar** — [LinkedIn](https://www.linkedin.com/in/avigec/) · [GitHub](https://github.com/avigec)
 
 _All data is synthetic and for demonstration only._
