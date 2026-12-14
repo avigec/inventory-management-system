@@ -2,7 +2,7 @@
 
 A full-stack inventory management system built with **MySQL**, **Python** and **Streamlit**. It tracks products, suppliers, stock movements and purchase reorders, with business logic handled by MySQL stored procedures and views.
 
-**🔗 Live demo:** _add your Streamlit link here_  
+**🔗 Live demo:** https://vigec-inventory.streamlit.app/  
 **🎥 Demo video / GIF:** _add here_
 
 ![Dashboard screenshot](docs/dashboard.png)
@@ -50,7 +50,7 @@ pip install -r requirements.txt
 3. `streamlit run app.py`
 
 ## ☁️ Deployment
-Hosted on Streamlit Community Cloud with a managed MySQL database (credentials supplied through Streamlit Secrets, never committed).
+The live demo runs on Streamlit Community Cloud using a SQLite copy of the data (`demo/inventory.db`), which is generated from MySQL by `tools/export_mysql_to_sqlite.py`. Changes made in the demo reset when the app restarts. Locally, the app runs on MySQL with stored procedures. Set `backend = "sqlite"` in Streamlit secrets to use the SQLite mode.
 
 ## 🔮 Future improvements
 - Replace `MAX(id)+1` with `AUTO_INCREMENT` keys to avoid race conditions
