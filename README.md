@@ -6,6 +6,7 @@ A full-stack inventory management system built with **MySQL**, **Python** and **
 **🎥 Demo video / GIF:** _add here_
 
 ![Dashboard screenshot](docs/dashboard.png)
+![Operational tasks screenshot](docs/dashboard2.png)
 
 ## ✨ Features
 | Area | What it does |
